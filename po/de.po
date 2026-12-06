@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: com.github.ryonakano.pinit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 17:30+0900\n"
-"PO-Revision-Date: 2026-12-06 15:51+0000\n"
+"PO-Revision-Date: 2026-12-07 16:51+0000\n"
 "Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/rosp/pinit/de/>\n"
 "Language: de\n"
@@ -87,7 +87,6 @@ msgid "Edit"
 msgstr "Bearbeiten"
 
 #: data/ui/shortcuts-dialog.blp:28
-#, fuzzy
 msgctxt "shortcut window"
 msgid "New Entry"
 msgstr "Neuer Eintrag"
@@ -126,7 +125,7 @@ msgstr "Eintrag aktualisiert."
 
 #: src/MainWindow.vala:126
 msgid "Failed to Load Entries"
-msgstr "Einträge konnten nicht geladen werden."
+msgstr "Einträge konnten nicht geladen werden"
 
 #: src/MainWindow.vala:127
 msgid "There was an error while loading app entries."
@@ -326,38 +325,38 @@ msgstr "Symboldatei auswählen"
 
 #: src/View/EditView.vala:397
 msgid "Failed to Open with External App"
-msgstr ""
+msgstr "Öffnen mit externem Programm fehlgeschlagen"
 
 #: src/View/EditView.vala:398
 msgid "There was an error while opening the file with an external app."
 msgstr ""
+"Beim Öffnen der Datei mit einem externen Programm ist ein Fehler aufgetreten."
 
 #: src/View/EditView.vala:453
-#, fuzzy
 msgid "Edit Entry"
-msgstr "Eintrag wird bearbeitet"
+msgstr "Eintrag bearbeiten"
 
 #: src/View/EditView.vala:455
-#, fuzzy, c-format
+#, c-format
 msgid "Edit “%s”"
-msgstr "Bearbeitung von „%s“"
+msgstr "„%s“ bearbeiten"
 
 #: src/View/EditView.vala:471
 msgid "Failed to Save Entry"
-msgstr ""
+msgstr "Speichern des Eintrags fehlgeschlagen"
 
 #: src/View/EditView.vala:474
 #, c-format
 msgid "Failed to Save Entry of “%s”"
-msgstr ""
+msgstr "Speichern des Eintrags „%s“ fehlgeschlagen"
 
 #: src/View/EditView.vala:479
 msgid "There was an error while saving the app entry."
-msgstr ""
+msgstr "Beim Speichern des Programm-Eintrags ist ein Fehler aufgetreten."
 
 #: src/View/FilesView.vala:32
 msgid "Create a new entry"
-msgstr "Einen neuen Eintrag erstellen"
+msgstr "Neuen Eintrag erstellen"
 
 #: src/View/FilesView.vala:39
 msgid "S_ystem"
@@ -390,41 +389,38 @@ msgid "Main Menu"
 msgstr "Hauptmenü"
 
 #: src/View/FilesView.vala:69
-#, fuzzy
 msgid "No Entries Found"
-msgstr "Keine gültigen App-Einträge gefunden"
+msgstr "Keine Einträge gefunden"
 
 #: src/View/FilesView.vala:70
 msgid "Click the + button on the top to create one."
 msgstr ""
+"Klicken Sie oben auf die Schaltfläche „+“, um einen Eintrag zu erstellen."
 
 #: src/View/FilesView.vala:117
 msgid "Delete…"
-msgstr "Löschen …"
+msgstr "Löschen…"
 
 #: src/View/FilesView.vala:154
-#, fuzzy
 msgid "Delete Entry?"
-msgstr "Gelöschter Eintrag."
+msgstr "Eintrag löschen?"
 
 #: src/View/FilesView.vala:156
 #, c-format
 msgid "Delete Entry of “%s”?"
-msgstr ""
+msgstr "„%s“ löschen?"
 
 #: src/View/FilesView.vala:161
 msgid "This removes the app from the launcher."
-msgstr "Dadurch wird die Anwendung aus dem Startprogramm entfernt."
+msgstr "Dadurch wird das Programm aus dem Startmenü entfernt."
 
 #: src/View/FilesView.vala:165
-#, fuzzy
 msgid "_Delete"
-msgstr "Löschen"
+msgstr "_Löschen"
 
 #: src/Widget/CategoriesRow.vala:63
-#, fuzzy
 msgid "Sound &amp; Video"
-msgstr "Audio und Video"
+msgstr "Audio &amp; Video"
 
 #: src/Widget/CategoriesRow.vala:64
 msgid "Audio"
@@ -436,28 +432,27 @@ msgstr "Video"
 
 #: src/Widget/CategoriesRow.vala:66
 msgid "Programming"
-msgstr ""
+msgstr "Programmierung"
 
 #: src/Widget/CategoriesRow.vala:67
 msgid "Education"
 msgstr "Bildung"
 
 #: src/Widget/CategoriesRow.vala:68
-#, fuzzy
 msgid "Games"
-msgstr "Spiel"
+msgstr "Spiele"
 
 #: src/Widget/CategoriesRow.vala:69
 msgid "Graphics"
-msgstr "Grafiken"
+msgstr "Grafik"
 
 #: src/Widget/CategoriesRow.vala:70
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 #: src/Widget/CategoriesRow.vala:71
 msgid "Office"
-msgstr "Buröautomation"
+msgstr "Büro"
 
 #: src/Widget/CategoriesRow.vala:72
 msgid "Science"
@@ -468,40 +463,39 @@ msgid "Settings"
 msgstr "Einstellungen"
 
 #: src/Widget/CategoriesRow.vala:74
-#, fuzzy
 msgid "System Tools"
-msgstr "System"
+msgstr "Systemwerkzeuge"
 
 #: src/Widget/CategoriesRow.vala:75
 msgid "Accessories"
-msgstr ""
+msgstr "Zubehör"
 
 #: src/Widget/CategoriesRow.vala:82
-#, fuzzy
 msgid "Categories"
-msgstr "Anwendungskategorien"
+msgstr "Kategorien"
 
 #: src/Widget/CategoriesRow.vala:83
 msgid "Categories applicable to the app. (You can select more than one.)"
 msgstr ""
+"Hier können Sie auswählen, welchen Kategorien das Programm zugeordnet werden "
+"soll. (Dabei ist auch eine Mehrfachauswahl möglich.)"
 
 #: src/Widget/KeywordsRow.vala:32
 msgid "Keyword"
-msgstr ""
+msgstr "Schlagwort"
 
 #: src/Widget/KeywordsRow.vala:36
-#, fuzzy
 msgid "Delete keyword"
-msgstr "Gelöschter Eintrag."
+msgstr "Schlagwort löschen"
 
 #: src/Widget/KeywordsRow.vala:57
 msgid "Keywords"
-msgstr ""
+msgstr "Schlagwörter"
 
 #: src/Widget/KeywordsRow.vala:58
 msgid "These words can be used as search terms."
-msgstr ""
+msgstr "Sie können diese Wörter als Suchbegriffe verwenden."
 
 #: src/Widget/KeywordsRow.vala:63
 msgid "Add a new keyword"
-msgstr ""
+msgstr "Neues Schlagwort hinzufügen"
