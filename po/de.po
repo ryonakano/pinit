@@ -4,20 +4,21 @@
 # J. Lavoie <j.lavoie@net-c.ca>, 2022.
 # Philipp Kiemle <philipp.kiemle@gmail.com>, 2023.
 # Fill read-only add-on <noreply-addon-fill@weblate.org>, 2024.
+# FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: com.github.ryonakano.pinit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 17:30+0900\n"
-"PO-Revision-Date: 2024-05-04 15:05+0000\n"
-"Last-Translator: Fill read-only add-on <noreply-addon-fill@weblate.org>\n"
+"PO-Revision-Date: 2026-12-06 15:51+0000\n"
+"Last-Translator: FasteryXD <fasteryxd@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/rosp/pinit/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5.3\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: data/pinit.desktop.in.in:2
 msgid "@APP_NAME@"
@@ -25,62 +26,65 @@ msgstr "@APP_NAME@"
 
 #: data/pinit.desktop.in.in:3
 msgid "Desktop File Creator"
-msgstr ""
+msgstr "Desktop-Datei-Ersteller"
 
 #: data/pinit.desktop.in.in:4 data/pinit.metainfo.xml.in.in:11
-#, fuzzy
 msgid "Pin portable apps to the launcher"
-msgstr "Dadurch wird die Anwendung aus dem Startprogramm entfernt."
+msgstr "Hinzufügen portabler Programme zum Startmenü"
 
 #: data/pinit.desktop.in.in:10
 msgid "Desktop;File;Create;Edit;Info;Icon;AppImage;"
-msgstr ""
+msgstr "Desktop;Datei;Erstellen;Bearbeiten;Info;Symbol;AppImage;"
 
 #: data/pinit.metainfo.xml.in.in:13
 msgid ""
 "Pin shortcuts for portable apps like raw executable files, AppImage files, "
 "etc. to the app launcher on your desktop."
 msgstr ""
+"Verknüpfen Sie Ihre portablen Programme, wie ausführbare Dateien oder "
+"AppImages, mit dem Startmenü Ihrer Desktop-Umgebung."
 
 #: data/pinit.metainfo.xml.in.in:16
 msgid "Other features include:"
-msgstr ""
+msgstr "Funktionen (u. a.):"
 
 #: data/pinit.metainfo.xml.in.in:20
 msgid "Edit or delete created app entries without opening the file manager"
 msgstr ""
+"Erstellte Programme ganz einfach bearbeiten oder löschen, ohne den "
+"Dateimanager öffnen zu müssen"
 
 #: data/pinit.metainfo.xml.in.in:21
 msgid "Automatically add the execute permission to the file you select"
-msgstr ""
+msgstr "Ausgewählte Dateien erhalten automatisch Ausführungsrechte"
 
 #: data/pinit.metainfo.xml.in.in:27
 msgid "App window in the light mode"
-msgstr ""
+msgstr "Anwendungsfenster im hellen Design"
 
 #: data/pinit.metainfo.xml.in.in:32
 msgid "App window in the dark mode"
-msgstr ""
+msgstr "Anwendungsfenster im dunklen Design"
 
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "General"
-msgstr ""
+msgstr "Allgemein"
 
 #: data/ui/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Tastenkürzel"
 
 #: data/ui/shortcuts-dialog.blp:19
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Beenden"
 
 #: data/ui/shortcuts-dialog.blp:25
 msgctxt "shortcut window"
 msgid "Edit"
-msgstr ""
+msgstr "Bearbeiten"
 
 #: data/ui/shortcuts-dialog.blp:28
 #, fuzzy
@@ -96,131 +100,131 @@ msgstr "Neuer Eintrag"
 #. John Doe https://example.com
 #: src/Application.vala:193
 msgid "translator-credits"
-msgstr ""
+msgstr "FasteryXD"
 
 #: src/MainWindow.vala:75
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to Delete Entry of “%s”"
-msgstr "Sind Sie sicher, dass Sie „%s“ löschen wollen?"
+msgstr "Der Eintrag „%s“ konnte nicht gelöscht werden"
 
 #: src/MainWindow.vala:76
 msgid "There was an error while removing the app entry."
-msgstr ""
+msgstr "Beim Löschen des Programm-Eintrags ist ein Fehler aufgetreten."
 
 #: src/MainWindow.vala:79 src/MainWindow.vala:129 src/View/EditView.vala:400
 #: src/View/EditView.vala:481
 msgid "_Close"
-msgstr ""
+msgstr "_Schließen"
 
 #: src/MainWindow.vala:90
 msgid "Entry deleted."
-msgstr ""
+msgstr "Eintrag gelöscht."
 
 #: src/MainWindow.vala:103
 msgid "Entry updated."
-msgstr ""
+msgstr "Eintrag aktualisiert."
 
 #: src/MainWindow.vala:126
 msgid "Failed to Load Entries"
-msgstr ""
+msgstr "Einträge konnten nicht geladen werden."
 
 #: src/MainWindow.vala:127
 msgid "There was an error while loading app entries."
-msgstr ""
+msgstr "Beim Laden der Programm-Einträge ist ein Fehler aufgetreten."
 
 #: src/MainWindow.vala:155
 msgid "Save Changes?"
-msgstr ""
+msgstr "Änderungen speichern?"
 
 #: src/MainWindow.vala:156
 msgid ""
 "Open entries contain unsaved changes. Changes which are not saved will be "
 "permanently lost."
 msgstr ""
+"Die geöffneten Einträge enthalten ungespeicherte Änderungen. Nicht "
+"gespeicherte Änderungen gehen dauerhaft verloren."
 
 #: src/MainWindow.vala:160 src/View/FilesView.vala:164
-#, fuzzy
 msgid "_Cancel"
-msgstr "Abbrechen"
+msgstr "_Abbrechen"
 
 #: src/MainWindow.vala:161
 msgid "_Discard"
-msgstr ""
+msgstr "_Verwerfen"
 
 #: src/MainWindow.vala:162 src/View/EditView.vala:40
-#, fuzzy
 msgid "_Save"
-msgstr "Speichern"
+msgstr "_Speichern"
 
 #: src/View/EditView.vala:69
 msgid "Required Fields"
-msgstr ""
+msgstr "Pflichtfelder"
 
 #: src/View/EditView.vala:70
 msgid "The following fields need to be filled to save."
-msgstr ""
+msgstr "Zum Speichern müssen die folgenden Felder ausgefüllt werden."
 
 #: src/View/EditView.vala:74
 msgid "App Name"
-msgstr "Name der Anwendung"
+msgstr "Programmname"
 
 #: src/View/EditView.vala:75
-#, fuzzy
-#| msgid "Shown in the launcher or Dock."
 msgid "Shown in the launcher or dock."
-msgstr "Wird im Launcher oder im Dock angezeigt."
+msgstr "Wird im Startmenü oder in der Desktop-Leiste angezeigt."
 
 #: src/View/EditView.vala:80
 msgid "Exec File"
-msgstr "Exec-Datei"
+msgstr "Ausführbare Datei"
 
 #: src/View/EditView.vala:81
 msgid ""
 "The command/app launched when you click the app entry in the launcher. "
 "Specify in an absolute path or an app's alias name."
 msgstr ""
-"Der Befehl/die Anwendung, der/die gestartet wird, wenn Sie auf den App-"
-"Eintrag im Launcher klicken. Geben Sie einen absoluten Pfad oder einen Alias-"
-"Namen der Anwendung an."
+"Legen Sie fest, welcher Befehl oder welches Programm beim Anklicken des "
+"Eintrags im Startmenü ausgeführt werden soll. Geben Sie dazu den "
+"vollständigen Dateipfad oder den Aliasnamen eines Programms an."
 
 #: src/View/EditView.vala:84
-#, fuzzy
 msgid "Select an executable file…"
-msgstr "Wählen Sie eine ausführbare Datei"
+msgstr "Wählen Sie eine ausführbare Datei aus…"
 
 #: src/View/EditView.vala:95
 msgid "Optional Fields"
-msgstr ""
+msgstr "Optionale Felder"
 
 #: src/View/EditView.vala:96
 msgid "Filling these fields improves discoverability in the app launcher."
 msgstr ""
+"Durch das Ausfüllen der nachfolgenden Felder lässt sich das Programm im Menü "
+"leichter finden."
 
 #: src/View/EditView.vala:100
 msgid "Icon File"
-msgstr "Symbol-Datei"
+msgstr "Symboldatei"
 
 #: src/View/EditView.vala:101
 msgid ""
 "The icon branding the app. Specify in an absolute path or an icon's alias "
 "name."
 msgstr ""
-"Das Symbol, das die Anwendung kennzeichnet. Geben Sie einen absoluten Pfad "
-"oder einen Aliasnamen des Symbols an."
+"Legen Sie das Symbol fest, mit dem das Programm angezeigt werden soll, indem "
+"Sie den Dateipfad oder einen Aliasnamen angeben."
 
 #: src/View/EditView.vala:104
-#, fuzzy
 msgid "Select an icon file…"
-msgstr "Wählen Sie eine Symboldatei"
+msgstr "Wählen Sie eine Symboldatei aus…"
 
 #: src/View/EditView.vala:112
 msgid "Generic Name"
-msgstr ""
+msgstr "Allgemeine Bezeichnung"
 
 #: src/View/EditView.vala:113
 msgid ""
 "Generic name of the app, for example \"Web Browser\" or \"Mail Client\"."
 msgstr ""
+"Geben Sie eine allgemeine Bezeichnung für das Programm ein, z. B. „Webbrowser"
+"“ oder „E-Mail-Programm“."
 
 #: src/View/EditView.vala:118
 msgid "Comment"
@@ -231,58 +235,70 @@ msgid ""
 "Descibes the app. May appear as a tooltip when you hover over the app entry "
 "in the launcher/dock."
 msgstr ""
+"Hier können Sie eine zusätzliche Beschreibung des Programms hinterlegen. Sie "
+"wird als Kurzinfo angezeigt, wenn Sie den Programmeintrag im Menü oder in "
+"der Desktop-Leiste mit dem Mauszeiger berühren."
 
 #: src/View/EditView.vala:133
 msgid "Advanced Configurations"
-msgstr ""
+msgstr "Erweiterte Einstellungen"
 
 #: src/View/EditView.vala:134
 msgid ""
 "You can create most app entries just by filling in the sections above. "
 "However, some apps may require the advanced configuration options below."
 msgstr ""
+"Die meisten Programmeinträge lassen sich erstellen, indem Sie die oben "
+"aufgeführten Felder ausfüllen. Bei einigen Programmen sind jedoch "
+"möglicherweise zusätzliche Einstellungen erforderlich."
 
 #: src/View/EditView.vala:138
 msgid "Startup WM Class"
-msgstr ""
+msgstr "WM-Startklasse"
 
 #: src/View/EditView.vala:139
 msgid ""
 "Associate the app with a window that has this ID. Use this if a different or "
 "duplicated icon appears in the dock when the app launches."
 msgstr ""
+"Geben Sie die ID des Fensters an, dem das Programm zugeordnet werden soll. "
+"Das ist beispielsweise hilfreich, wenn beim Programmstart ein anderes oder "
+"doppeltes Symbol in der Desktop-Leiste erscheint."
 
 #: src/View/EditView.vala:144
 msgid "Run in Terminal"
 msgstr "Im Terminal ausführen"
 
 #: src/View/EditView.vala:145
-#, fuzzy
 msgid "Turn on if you want to register a CUI app."
-msgstr "Tragen Sie dies ein, wenn Sie eine CUI-Anwendung registrieren möchten."
+msgstr ""
+"Aktivieren Sie diese Option, wenn Sie ein CUI-Programm registrieren möchten."
 
 #: src/View/EditView.vala:150
 msgid "Hide in Applications Menu"
-msgstr ""
+msgstr "Im Anwendungsmenü ausblenden"
 
 #: src/View/EditView.vala:151
 msgid ""
 "Useful when you won't launch the app by itself, but want to associate it "
 "with filetypes to open files with the app from file managers."
 msgstr ""
+"Diese Option ist sinnvoll, wenn Sie das Programm nicht direkt starten "
+"möchten. Stattdessen können Sie damit bestimmte Dateitypen verknüpfen und "
+"diese anschließend direkt über den Dateimanager mit dem Programm öffnen."
 
 #: src/View/EditView.vala:155
-#, fuzzy
 msgid "_Open"
-msgstr "Öffnen"
+msgstr "_Öffnen"
 
 #: src/View/EditView.vala:159
 msgid "Open with Text Editor"
-msgstr ""
+msgstr "Im Texteditor öffnen"
 
 #: src/View/EditView.vala:160
 msgid "You can also edit more options by opening with a text editor."
 msgstr ""
+"Im Texteditor können Sie weitere und spezifischere Einstellungen vornehmen."
 
 #: src/View/EditView.vala:205
 msgid "New Entry"
@@ -290,26 +306,23 @@ msgstr "Neuer Eintrag"
 
 #: src/View/EditView.vala:221 src/View/EditView.vala:429
 msgid "Untitled App"
-msgstr ""
+msgstr "Unbenanntes Programm"
 
 #: src/View/EditView.vala:241
-#, fuzzy
 msgid "Select Executable File"
-msgstr "Wählen Sie eine ausführbare Datei"
+msgstr "Ausführbare Datei auswählen"
 
 #: src/View/EditView.vala:242 src/View/EditView.vala:299
-#, fuzzy
 msgid "_Select"
-msgstr "Auswählen"
+msgstr "_Auswählen"
 
 #: src/View/EditView.vala:295
 msgid "ICO, PNG, SVG, or XMP files"
 msgstr "ICO-, PNG-, SVG- oder XMP-Dateien"
 
 #: src/View/EditView.vala:298
-#, fuzzy
 msgid "Select Icon File"
-msgstr "Wählen Sie eine Symboldatei"
+msgstr "Symboldatei auswählen"
 
 #: src/View/EditView.vala:397
 msgid "Failed to Open with External App"
@@ -347,38 +360,34 @@ msgid "Create a new entry"
 msgstr "Einen neuen Eintrag erstellen"
 
 #: src/View/FilesView.vala:39
-#, fuzzy
 msgid "S_ystem"
-msgstr "System"
+msgstr "S_ystem"
 
 #: src/View/FilesView.vala:40
-#, fuzzy
 msgid "_Light"
-msgstr "Hell"
+msgstr "_Hell"
 
 #: src/View/FilesView.vala:41
-#, fuzzy
 msgid "_Dark"
-msgstr "Dunkel"
+msgstr "_Dunkel"
 
 #: src/View/FilesView.vala:44
-#, fuzzy
 msgid "_Style"
-msgstr "Stil"
+msgstr "_Stil"
 
 #: src/View/FilesView.vala:45
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Tastenkürzel"
 
 #. TRANSLATORS: %s will be replaced by the app name
 #: src/View/FilesView.vala:49
-#, fuzzy, c-format
+#, c-format
 msgid "_About %s"
-msgstr "Über %s …"
+msgstr "_Über %s"
 
 #: src/View/FilesView.vala:53
 msgid "Main Menu"
-msgstr ""
+msgstr "Hauptmenü"
 
 #: src/View/FilesView.vala:69
 #, fuzzy
