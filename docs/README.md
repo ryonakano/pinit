@@ -1,7 +1,10 @@
 # Documentation
 We use documentation comments for clarifying interfaces (so-called "Black Box").
 
-You can refer to them locally to help your coding and you should edit them if you change the internal behavior
+Generated documentations are available on [GitHub Pages](https://ryonakano.github.io/pinit/), which is updated per release of the app.
+You can also generate documentation locally with the mentioned steps below.
+
+You can refer to them to help your coding and you should edit them if you change the internal behavior
 or the interface of methods.
 
 ## Generate Documentation From Source Code
