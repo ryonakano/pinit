@@ -8,20 +8,21 @@
 # Lilian THOMAS <lilian.thomas@zaclys.net>, 2024.
 # Stella and Charlie <littlepastelworld@gmail.com>, 2025.
 # p-sage <p-sage@users.noreply.hosted.weblate.org>, 2025.
+# Arka Khorchidian <arkakhorchidianbrand@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: com.github.ryonakano.pinit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 17:30+0900\n"
-"PO-Revision-Date: 2025-10-20 04:53+0000\n"
-"Last-Translator: p-sage <p-sage@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
+"Last-Translator: Arka Khorchidian <arkakhorchidianbrand@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/rosp/pinit/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/pinit.desktop.in.in:2
 msgid "@APP_NAME@"
@@ -65,11 +66,11 @@ msgstr ""
 
 #: data/pinit.metainfo.xml.in.in:27
 msgid "App window in the light mode"
-msgstr "Vue des application en mode clair"
+msgstr "Fenêtre de l'application en mode clair"
 
 #: data/pinit.metainfo.xml.in.in:32
 msgid "App window in the dark mode"
-msgstr "Vue des applications en mode sombre"
+msgstr "Fenêtre de l'application en mode sombre"
 
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
@@ -104,7 +105,7 @@ msgstr "Nouvelle entrée"
 #. John Doe https://example.com
 #: src/Application.vala:193
 msgid "translator-credits"
-msgstr "Irénée THIRION"
+msgstr "Arka Khorchidian"
 
 #: src/MainWindow.vala:75
 #, c-format
@@ -119,7 +120,7 @@ msgstr ""
 #: src/MainWindow.vala:79 src/MainWindow.vala:129 src/View/EditView.vala:400
 #: src/View/EditView.vala:481
 msgid "_Close"
-msgstr "Fermer"
+msgstr "_Fermer"
 
 #: src/MainWindow.vala:90
 msgid "Entry deleted."
