@@ -5,13 +5,14 @@
 # Сергій <sergiy.goncharuk.1@gmail.com>, 2024.
 # Fill read-only add-on <noreply-addon-fill@weblate.org>, 2024.
 # Димко <Dymkovych@proton.me>, 2026.
+# Ihor Hordiichuk <ihor_ck@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: com.github.ryonakano.pinit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 17:30+0900\n"
-"PO-Revision-Date: 2026-12-15 20:51+0000\n"
-"Last-Translator: Димко <Dymkovych@proton.me>\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
+"Last-Translator: Ihor Hordiichuk <ihor_ck@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/rosp/pinit/uk/>"
 "\n"
 "Language: uk\n"
@@ -62,7 +63,7 @@ msgstr "Автододавання дозволу на виконання до �
 
 #: data/pinit.metainfo.xml.in.in:27
 msgid "App window in the light mode"
-msgstr "Вікно застосунку у світловому режимі"
+msgstr "Вікно застосунку у світлому режимі"
 
 #: data/pinit.metainfo.xml.in.in:32
 msgid "App window in the dark mode"
@@ -101,7 +102,7 @@ msgstr "Новий запис"
 #. John Doe https://example.com
 #: src/Application.vala:193
 msgid "translator-credits"
-msgstr "Ihor Hordiichuk"
+msgstr "<igor_ck@outlook.com> Ігор Гордійчук"
 
 #: src/MainWindow.vala:75
 #, c-format
@@ -356,7 +357,7 @@ msgstr "Створити новий запис"
 
 #: src/View/FilesView.vala:39
 msgid "S_ystem"
-msgstr "С_истемно"
+msgstr "Як у с_истемі"
 
 #: src/View/FilesView.vala:40
 msgid "_Light"
